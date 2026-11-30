@@ -1,0 +1,26 @@
+﻿# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Backend
+backend/target/
+backend/.env
+backend/.env.*
+
+# IDE
+.vscode/
+.idea/
+*.iml
+backend/.classpath
+backend/.project
+backend/.settings/
+
+# Logs
+*.log
+
+# Operating System
+.DS_Store
+Thumbs.db
