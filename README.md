@@ -89,7 +89,7 @@ README would rather say that plainly than claim a test that didn't happen.
 [home-page3](https://github.com/krnuthannuthu/Theatre_Ticket_Booking_Management/blob/main/home-page3.png?raw=true)
 [booking-page1](https://github.com/krnuthannuthu/Theatre_Ticket_Booking_Management/blob/main/booking-page1.png?raw=true)
 [booking-page2](https://github.com/krnuthannuthu/Theatre_Ticket_Booking_Management/blob/main/booking-page2.png?raw=true)
-[admin-page]()
+[admin-page](https://github.com/krnuthannuthu/Theatre_Ticket_Booking_Management/blob/main/admin-page.png?raw=true)
 [report-page1](https://github.com/krnuthannuthu/Theatre_Ticket_Booking_Management/blob/main/report-page1.png?raw=true)
 [report-page2](https://github.com/krnuthannuthu/Theatre_Ticket_Booking_Management/blob/main/report-page2.png?raw=true)
 
